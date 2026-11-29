@@ -16,6 +16,20 @@ const projects = [
       "Cross-platform workout journal and private digital trainer with no tracking.",
     url: "https://github.com/norrdev/OpenGym",
     tags: ["Cross-platform", "SQLite", "Privacy-first", "Fitness"]
+  },
+  {
+    name: "GTasks",
+    description:
+      "Local-first task manager that syncs with Google Tasks and Nextcloud, with a calendar and location-based reminders.",
+    url: "/gtasks",
+    tags: ["Flutter", "Google Tasks", "Nextcloud", "Local-first"]
+  },
+  {
+    name: "GTasksMCP",
+    description:
+      "Self-hosted remote MCP server that lets Claude read and manage Google Tasks.",
+    url: "https://github.com/norrdev/GTasksMCP",
+    tags: ["TypeScript", "MCP", "OAuth", "Docker"]
   }
 ];
 
@@ -43,10 +57,9 @@ const year = new Date().getFullYear();
     <h2 id="projects-title" class="label">Featured projects</h2>
     <ul class="projects">
       {
-        projects.map((project, i) => (
+        projects.map((project) => (
           <li>
-            <a class="project" href={project.url} target="_blank" rel="noreferrer">
-              <span class="project-index">{String(i + 1).padStart(2, "0")}</span>
+            <a class="project" href={project.url} {...(project.url.startsWith("http") && { target: "_blank", rel: "noreferrer" })}>
               <div class="project-body">
                 <h3>
                   {project.name}
@@ -58,7 +71,7 @@ const year = new Date().getFullYear();
                 </ul>
               </div>
               <svg class="project-arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7" /><path d="M8 7h9v9" /></svg>
-              <span class="visually-hidden">(opens GitHub in a new tab)</span>
+              {project.url.startsWith("http") && <span class="visually-hidden">(opens GitHub in a new tab)</span>}
             </a>
           </li>
         ))

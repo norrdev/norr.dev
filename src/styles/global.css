@@ -181,7 +181,7 @@ h1 {
 .project {
   position: relative;
   display: grid;
-  grid-template-columns: 2.5rem 1fr auto;
+  grid-template-columns: 1fr auto;
   gap: 0 1rem;
   align-items: start;
   padding: 1.6rem 0.75rem;
@@ -193,13 +193,6 @@ h1 {
 
 .project:hover {
   background: var(--surface);
-}
-
-.project-index {
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  color: var(--muted);
-  padding-top: 0.3rem;
 }
 
 .project-body h3 {
@@ -262,6 +255,28 @@ h1 {
 .project:hover .project-arrow {
   color: var(--accent);
   transform: translate(3px, -3px);
+}
+
+/* Project page features */
+.features {
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+
+.features > div {
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.features dt {
+  font-family: var(--font-display);
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.features dd {
+  margin: 0;
+  color: var(--muted);
 }
 
 /* Closing illustration */
@@ -350,12 +365,3 @@ h1 {
   }
 }
 
-@media (max-width: 560px) {
-  .project {
-    grid-template-columns: 1fr auto;
-  }
-
-  .project-index {
-    display: none;
-  }
-}

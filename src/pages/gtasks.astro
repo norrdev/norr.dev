@@ -1,0 +1,61 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const features = [
+  ["Local-first", "Fast task management on SQLite; syncs in the background."],
+  ["Google Tasks, Nextcloud and Local", "One Google account, any number of Nextcloud accounts and a local-only account at once; the synced ones both ways."],
+  ["Outliner", "Collapsible subtasks, with unlimited nesting for Nextcloud."],
+  ["Nextcloud task fields", "Priority, tags, start and due time, progress, place, recurrence, and reminders from the task's alarms."],
+  ["Calendar", "Google and Nextcloud calendars in day, multi-day and week views; drag and resize events and timed tasks."],
+  ["Today", "A day ribbon with what is on now and next, and travel time to the next event's place."],
+  ["Swipe actions", "On phones, swipe a task to complete it, set its date or delete it."],
+  ["Contexts", "Places with a geofence; tasks tagged @place remind you when you arrive."]
+];
+
+const year = new Date().getFullYear();
+---
+
+<Layout title="GTasks — norr.dev" description="Local-first task manager that syncs with Google Tasks and Nextcloud.">
+  <header class="site-header reveal">
+    <a class="brand" href="/" aria-label="norr.dev — home">
+      <img src="/images/avatar.png" alt="" class="brand-mark" width="192" height="192" />
+      <span class="brand-name">norr<span>.dev</span></span>
+    </a>
+    <a class="header-link" href="/">← All projects</a>
+  </header>
+
+  <section class="hero reveal">
+    <p class="label">Flutter · Android, iOS, macOS</p>
+    <h1>GTasks</h1>
+    <p class="lede">
+      A cross-platform task manager that syncs with Google Tasks and Nextcloud Tasks side by side,
+      keeps a local-only account for tasks that never leave the device, and adds a calendar and
+      location-based reminders.
+    </p>
+    <ul class="tags" aria-label="Tags">
+      <li>Flutter</li><li>Google Tasks</li><li>Nextcloud</li><li>Local-first</li>
+    </ul>
+  </section>
+
+  <section class="section reveal delay-1" aria-labelledby="features-title">
+    <h2 id="features-title" class="label">Features</h2>
+    <dl class="features">
+      {
+        features.map(([name, text]) => (
+          <div>
+            <dt>{name}</dt>
+            <dd>{text}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <footer class="footer reveal delay-2" style="margin-top: auto">
+    <span class="footer-copy">© {year} norr.dev</span>
+    <nav class="footer-links" aria-label="Contact">
+      <a href="https://github.com/norrdev" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="mailto:mail@norr.dev">mail@norr.dev</a>
+    </nav>
+  </footer>
+</Layout>

@@ -1,5 +1,8 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://norr.dev"
+  site: "https://norr.dev",
+  build: {
+    inlineStylesheets: "always"
+  }
 });

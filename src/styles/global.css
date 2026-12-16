@@ -31,12 +31,14 @@
 
 html {
   background: var(--bg);
+  overflow-x: clip;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
   background: transparent;
+  overflow-x: clip;
   color: var(--text);
   font-family: var(--font-sans);
   font-size: 1rem;
@@ -95,8 +97,8 @@ a {
   border: 1px solid var(--surface-border);
   border-radius: 16px;
   box-shadow: var(--shadow-soft);
-  backdrop-filter: blur(14px) saturate(135%);
   -webkit-backdrop-filter: blur(14px) saturate(135%);
+  backdrop-filter: blur(14px) saturate(135%);
 }
 
 .brand {
@@ -159,8 +161,8 @@ a {
   border: 1px solid var(--surface-border);
   border-radius: 18px;
   box-shadow: var(--shadow-soft);
-  backdrop-filter: blur(16px) saturate(140%);
   -webkit-backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(16px) saturate(140%);
 }
 
 .hero::before {
@@ -221,8 +223,8 @@ h1 {
   border: 1px solid var(--surface-border);
   border-radius: 999px;
   box-shadow: 0 4px 14px -4px rgba(12, 43, 66, 0.12);
-  backdrop-filter: blur(12px) saturate(135%);
   -webkit-backdrop-filter: blur(12px) saturate(135%);
+  backdrop-filter: blur(12px) saturate(135%);
   color: var(--text);
 }
 
@@ -256,8 +258,8 @@ h1 {
   border: 1px solid var(--surface-border);
   border-radius: 16px;
   box-shadow: var(--shadow-soft);
-  backdrop-filter: blur(14px) saturate(135%);
   -webkit-backdrop-filter: blur(14px) saturate(135%);
+  backdrop-filter: blur(14px) saturate(135%);
   text-decoration: none;
   transition:
     background-color 0.25s ease,
@@ -349,8 +351,8 @@ h1 {
   border: 1px solid var(--surface-border);
   border-radius: 18px;
   box-shadow: var(--shadow-soft);
-  backdrop-filter: blur(14px) saturate(135%);
   -webkit-backdrop-filter: blur(14px) saturate(135%);
+  backdrop-filter: blur(14px) saturate(135%);
   overflow: hidden;
 }
 
@@ -397,8 +399,8 @@ h1 {
   border: 1px solid var(--surface-border);
   border-radius: 16px;
   box-shadow: var(--shadow-soft);
-  backdrop-filter: blur(14px) saturate(135%);
   -webkit-backdrop-filter: blur(14px) saturate(135%);
+  backdrop-filter: blur(14px) saturate(135%);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;

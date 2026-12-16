@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import NordicBackdrop from "../components/NordicBackdrop.astro";
 
 interface Props {
   title?: string;
@@ -18,7 +19,7 @@ const {
     <meta charset="UTF-8" />
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f7f7f3" />
+    <meta name="theme-color" content="#89b7c8" />
     <meta name="generator" content={Astro.generator} />
     <link rel="icon" type="image/png" href="/images/image.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -27,6 +28,7 @@ const {
     <title>{title}</title>
   </head>
   <body>
+    <NordicBackdrop />
     <main class="container">
       <slot />
     </main>
